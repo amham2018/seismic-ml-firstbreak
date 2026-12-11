@@ -12,7 +12,7 @@ Implements:
   - Training data generation utilities
 
 Author: Senior Geophysicist
-License: MIT
+License: Proprietary. See LICENSE.
 """
 
 import numpy as np

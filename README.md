@@ -124,4 +124,4 @@ For larger datasets, the CNN architecture can be ported to PyTorch/TensorFlow wi
 
 ## License
 
-MIT License
+The current version is proprietary. See [LICENSE](LICENSE) for usage terms. Earlier versions retain their original license terms.
